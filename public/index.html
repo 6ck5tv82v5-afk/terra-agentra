@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地脉 TERRA · 华盛顿州土壤数字孪生</title><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M4 9h24v4H4z' fill='%236fae62'/><path d='M4 14h24v5H4z' fill='%235c3018'/><path d='M4 20h24v3H4z' fill='%23e9a13b'/><path d='M4 24h24v4H4z' fill='%23b93526'/></svg>">
+<link rel="stylesheet" href="vendor/noto-serif-700.css"><link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script></head>
+<body class="boot">
+<div id="stage"></div><div id="labels"></div><div id="callouts"></div><div id="rect"></div>
+<header id="top"><div class="brand"><b>地脉</b><span>TERRA</span></div><nav id="modes" aria-label="功能"></nav><div class="tools" id="tools"></div></header>
+<aside id="left" aria-label="图层"></aside>
+<aside id="right" aria-label="分析面板"><div id="panel"></div><div id="chat" hidden></div></aside>
+<div id="form" class="seg" role="group" aria-label="展示形式"></div><div id="view"></div>
+<div id="timeline" hidden></div>
+<form id="ask" autocomplete="off"><i aria-hidden="true"></i><input id="q" aria-label="向智能体提问" placeholder="问地脉：哪里适合种葡萄但侵蚀风险低？"><button type="submit">提问</button></form>
+<div id="tip" role="status"></div><div id="cap" hidden></div><div id="toast" role="alert"></div>
+<div id="boot"><div class="bt"><h1>地脉</h1><p>华盛顿州土壤数字孪生系统</p><div class="bar"><i id="bar"></i></div><small id="bmsg">正在读取土壤数据</small></div><button id="skip" hidden>跳过开场</button></div>
+<div id="modal" hidden></div><div id="report" hidden></div>
+<script src="vendor/echarts.min.js"></script><script type="module" src="js/main.js"></script></body></html>

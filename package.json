@@ -1,0 +1,1 @@
+{"type":"module","scripts":{"start":"node server.mjs","test":"node test/plan.mjs && node test/agentra.mjs && node test/agentra-agent.mjs && node test/model.mjs state && node test/agent.mjs"}}
